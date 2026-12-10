@@ -68,7 +68,7 @@ jobs:
           # with this variable.
           MISE_PARANOID: 'true'
         with:
-          version: 2026.12.0
+          version: 2026.12.2
           cache: false
 
       - name: ghalint
